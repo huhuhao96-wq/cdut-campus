@@ -4,7 +4,7 @@
 
 ![西门校庆夜景，Blender 模型渲染](gallery/west-gate.jpg)
 
-**[下载完整源码和模型](https://github.com/huhuhao96-wq/cdut-campus/archive/refs/heads/main.zip)** · [看 12 张渲染图](gallery/README.md) · [查看发布包](https://github.com/huhuhao96-wq/cdut-campus/releases) · [署名与许可](NOTICE.md)
+**[下载完整源码和模型](https://github.com/huhuhao96-wq/cdut-campus/archive/refs/heads/main.zip)** · [看 12 张渲染图](gallery/README.md) · [6 条漫游视频](https://github.com/huhuhao96-wq/cdut-campus/tree/codex/renders) · [下载视频合集](https://github.com/huhuhao96-wq/cdut-campus/archive/refs/heads/codex/renders.zip) · [署名与许可](NOTICE.md)
 
 ## 从哪里开始
 
@@ -17,6 +17,8 @@
 | 只看模型 | [砚湖环线 GLB](ue5/SourceArt/CDUT-Yanhu.glb) 可直接导入 Blender，范围覆盖西区部分地标。 |
 
 ## 沿着镜头找地标
+
+单独播放或下载 [日景漫游](https://raw.githubusercontent.com/huhuhao96-wq/cdut-campus/refs/heads/codex/renders/01-CDUT-Day.mp4)、[夜航漫游](https://raw.githubusercontent.com/huhuhao96-wq/cdut-campus/refs/heads/codex/renders/02-CDUT-Night.mp4) 或 [水图与珙桐竖屏近景](https://raw.githubusercontent.com/huhuhao96-wq/cdut-campus/refs/heads/codex/renders/03-Yanhu-Gongtong.mp4)。视频无配乐，单独存放在 [视频分支](https://github.com/huhuhao96-wq/cdut-campus/tree/codex/renders)，主分支的 ZIP 只包含项目和图片。
 
 | 砚湖 · 水上图书馆 | 珙桐花园餐厅 |
 | --- | --- |
