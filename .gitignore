@@ -1,0 +1,28 @@
+# Local development
+.venv/
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.blend@
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.wav
+*.mp3
+*.mp4
+*.zip
+# Unreal Engine builds
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.vcxproj*
+
